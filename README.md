@@ -1,9 +1,9 @@
 # 🤖 Weekly AI Updates
 
-Last updated: Mon Nov 30 21:51:04 UTC 2026
+Last updated: Mon Dec  7 22:20:56 UTC 2026
 
 - NYT &gt; Technology
-- Anthropic’s Stock Debut Could Hurt Tech Start-Ups
-- Jensen Huang Apologizes to Nvidia Employees, Says He Is in Therapy
-- With Jensen Huang’s Return as C.E.O., Trump Effectively Overrode Nvidia’s Board
-- From Chinese Factory Town to the Nvidia Scandal: The Rise of Alice Huang
+- How China Exploited a Loophole to Access Nvidia Chips and American Money
+- How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares
+- Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation
+- U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous
